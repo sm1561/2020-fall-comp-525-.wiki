@@ -1,3 +1,7 @@
+Project Proposal   
+SaiKiranReddy Mothe   
+November 18, 2020
+
 **Motivation** 
 
 It has been estimated that the customer reviews bring Amazon.com about $2.7 billion in additional revenue. I have decided to do a project, which is based on the reviews of the customers. I took a data set, which consists of reviews of fine foods from amazon and the reviews include product and user information, ratings, and a plain text review. This project's main motto is to help the people who want to buy food products online from amazon. I got motivated to this project because in this current pandemic situation, fear of contracting Covid-19 pushed shoppers to the web and while shopping online it is difficult to choose the product. The reviews posted by the customers are very helpful to choose the product. My project gives consumers a reasonable choice to make their purchasing decisions based on the reviews.
